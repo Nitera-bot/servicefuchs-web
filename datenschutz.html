@@ -37,8 +37,8 @@
   <li>Alle deine Daten liegen nur auf deinem Gerät. Es gibt keinen Server des Anbieters.</li>
   <li>Es gibt kein Nutzerkonto. Du musst dich nirgends registrieren.</li>
   <li>Ich erhalte deine Daten nicht – weder Fahrzeuge noch Einträge, Belege oder deinen Standort.</li>
-  <li>Keine Werbebanner, kein Tracking, keine Analyse-Dienste, keine Absturzberichte. Einzige Anzeige: ein gekennzeichneter Link zu einem Versicherungsvergleich (<a href="#versicherungsvergleich">Abschnitt 5</a>).</li>
-  <li>Daten verlassen dein Gerät nur für Funktionen, die du nutzt oder eingeschaltet hast: Tankstellensuche mit eigenem Key (dazu die Prüfung deiner Preisalarme beim App-Start, wenn du welche angelegt hast), Kartenansicht, Google Maps, Kauf über Google Play, Google-Drive-Backup (auch automatisch, wenn du die Automatik einschaltest), Backup, Übergabe oder Export als Datei. Einzige Ausnahmen ohne dein Zutun: Beim App-Start fragt die App Google Play still ab, welche Käufe zu deinem Google-Konto gehören, und gelegentlich bittet sie die Play-Store-App deines Geräts um eine Bewertung (<a href="#dritte">Abschnitt 5</a>).</li>
+  <li>Keine Werbebanner und keine Tracking-, Analyse- oder Absturzdienste von mir. Die Google-Bibliothek für das Scannen (ML Kit) sendet aber technische Nutzungs- und Leistungsdaten an Google – keine Bilder und keinen erkannten Text (<a href="#dritte">Abschnitt 5</a>). Einzige Anzeige: ein gekennzeichneter Link zu einem Versicherungsvergleich (<a href="#versicherungsvergleich">Abschnitt 5</a>).</li>
+  <li>Daten verlassen dein Gerät nur für Funktionen, die du nutzt oder eingeschaltet hast: Tankstellensuche mit eigenem Key (dazu die Prüfung deiner Preisalarme beim App-Start, wenn du welche angelegt hast), Kartenansicht, Google Maps, Kauf über Google Play, Google-Drive-Backup (auch automatisch, wenn du die Automatik einschaltest), Backup, Übergabe oder Export als Datei. Einzige Ausnahmen ohne dein Zutun: Beim App-Start fragt die App Google Play still ab, welche Käufe zu deinem Google-Konto gehören und ob es eine neuere Version der App gibt (abschaltbar), und gelegentlich bittet sie die Play-Store-App deines Geräts um eine Bewertung (<a href="#dritte">Abschnitt 5</a>).</li>
   <li>Diese Webseite setzt keine Cookies und lädt nichts von Dritten.</li>
 </ul>
 
@@ -55,11 +55,11 @@
   <li><strong>Teilelager:</strong> Ersatzteile, die du notierst – Bezeichnung, Menge, Teilenummer, Hersteller, Lagerort, Notiz – und die Fahrzeuge, denen du sie zuordnest. Nur auf deinem Gerät und in deinem Backup, nie in einer Übergabe.</li>
   <li><strong>Fixkosten, Fahrzeugwerte und km-Stände</strong> für die Statistik.</li>
   <li><strong>Logbuch (Pro, Export als Fahrtenbuch):</strong> Fahrten mit km-Stand vorher und nachher, Zweck, Start, Ziel, Anlass und Fahrer. Orte und Fahrernamen dienen außerdem als Vorschläge für spätere Eingaben.</li>
-  <li><strong>Kostenteilung (Pro):</strong> Namen von Personen, mit denen du Kosten teilst, und ihr Anteil. Diese Namen gibst du selbst ein; sie verlassen das Gerät nur in deinem Backup, im Drive-Backup und – wenn du es einschaltest – im CSV-Export (<a href="#drive">Abschnitte 6</a> und <a href="#dateien">7</a>), nie in der Übergabedatei.</li>
+  <li><strong>Kostenteilung (Pro):</strong> Namen von Personen, mit denen du Kosten teilst, und ihr Anteil. Diese Namen gibst du selbst ein; sie verlassen das Gerät nur in deinem Backup, im Drive-Backup und – wenn du es einschaltest – im Excel-Export (<a href="#drive">Abschnitte 6</a> und <a href="#dateien">7</a>), nie in der Übergabedatei.</li>
   <li><strong>Tankstellen:</strong> deine Favoriten mit Adresse, Position und zuletzt gesehenen Preisen sowie deine Preisalarme.</li>
   <li><strong>Einstellungen:</strong> Darstellung, sichtbare Statistik-Karten, Vergleichslinie, Kraftstoffsorte und Suchradius, Fuchs an oder aus, Animationen, hohe Bildwiederholrate, Fotogröße – und, wenn du ihn einträgst, dein persönlicher Tankerkönig-<abbr title="Application Programming Interface">API</abbr>-Key.</li>
   <li><strong>Fuchs-Punkte:</strong> XP-Ereignisse, Level, Erfolge und Monatsziel. Abschaltbar in den Einstellungen.</li>
-  <li><strong>Käufe:</strong> Produkt-ID und Kauf-ID von Google Play, damit die App weiß, welche Pro-Funktionen freigeschaltet sind. Keine Zahlungsdaten.</li>
+  <li><strong>Käufe:</strong> Produkt-ID und Kauf-ID von Google Play, damit die App weiß, ob dein Pro-Abo aktiv ist. Keine Zahlungsdaten.</li>
   <li><strong>App-Sperre:</strong> die PIN nur als gesalzener PBKDF2-Hash, dazu die Einstellung für Biometrie, die Sperrzeit und die Zahl der Fehlversuche. Die PIN selbst speichert die App nie.</li>
   <li><strong>Briefkopf (Pro):</strong> Name oder Firma, Adresszeilen und ein Logo für deine PDF-Berichte.</li>
   <li><strong>Firmen-Vorlagen (Pro):</strong> PDF-Dateien, die du als Blanko-Formular auswählst (unverändert gespeichert, wie PDF-Belege), mit Name, Seitengrößen und den Feldern, die du darauf platzierst (Datenquelle, Position, Schriftgröße, freier Text). Zum Anzeigen und Ausfüllen liest der PDF-Leser von Android die Vorlage auf dem Gerät; dabei geht nichts an Dritte.</li>
@@ -72,11 +72,12 @@
 <p>Die App braucht diese Daten, um zu funktionieren: Serviceheft führen, Erinnerungen melden, Statistik rechnen, Belege zeigen, Fahrtenbuch führen, Pro-Funktionen freischalten, App-Sperre prüfen. Nichts davon dient Werbung, Profilbildung oder Analyse.</p>
 
 <h3>Rechtsgrundlage</h3>
-<p>Die Verarbeitung auf deinem Gerät ist nötig, um dir die App bereitzustellen (Art. 6 Abs. 1 lit. b <abbr title="Datenschutz-Grundverordnung">DSGVO</abbr>). Wichtig: Ich erhalte diese Daten nie. Diese Daten verlassen das Gerät nur in den Fällen aus den <a href="#dritte">Abschnitten 5</a> bis <a href="#dateien">7</a>, und nur, wenn du das auslöst.</p>
+<p>Diese Daten verarbeitet die App nur auf deinem Gerät. Ich habe keinen Zugriff darauf und erhalte sie nie. Soweit ich dafür überhaupt als Verantwortlicher gelte, ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b <abbr title="Datenschutz-Grundverordnung">DSGVO</abbr> (Bereitstellung der App nach den Nutzungsbedingungen). Gibst du Daten anderer Personen ein – zum Beispiel Namen bei der Kostenteilung, Fahrer im Logbuch oder Käuferdaten im Kaufvertrag –, bist du für diese Daten selbst verantwortlich, besonders wenn du die App beruflich nutzt. Daten verlassen das Gerät nur in den Fällen aus den <a href="#dritte">Abschnitten 5</a> bis <a href="#dateien">7</a>.</p>
 
 <h3>Speicherdauer</h3>
 <p>Die Daten bleiben auf deinem Gerät, bis du sie in der App löschst oder die App deinstallierst. Dateien, die du als Backup, Übergabe oder Export außerhalb der App gespeichert hast, bleiben dort, bis du sie löschst.</p>
 <p>Gerätesicherung von Android: Die App nimmt an der automatischen Android-Sicherung (Google-Konto, Übertragung auf ein neues Gerät, adb backup) nicht teil. Ihre Daten wandern deshalb nicht über Android auf ein neues Gerät; nutze dafür das Backup der App (.fuchs-Datei oder Google Drive, <a href="#drive">Abschnitte 6</a> und <a href="#dateien">7</a>).</p>
+<p>Sicherheitskopien auf dem Gerät: Bevor ein App-Update die Datenbank umbaut, legt die App eine Kopie der Datenbank im App-eigenen Speicher an (höchstens zwei). Bevor du ein Backup wiederherstellst, sichert sie den bisherigen Stand ohne Belege für sieben Tage, damit du die Wiederherstellung rückgängig machen kannst. Beide Kopien liegen nur auf deinem Gerät, stehen in keinem Backup und verschwinden mit der Deinstallation.</p>
 
 <h2 id="berechtigungen">4. Berechtigungen</h2>
 <p>Die App fragt eine Berechtigung erst, wenn du die zugehörige Funktion nutzt. Alle Berechtigungen sind optional – ohne sie fehlt nur die jeweilige Funktion.</p>
@@ -85,12 +86,16 @@
   <li><strong>Standort</strong> (ungefähr oder genau): nur für die Tankstellensuche im Tab „Tanken“ mit deinem eigenen Tankerkönig-Key und nur, wenn du die Suche startest. Der Standort ist der Mittelpunkt der Umkreissuche und geht an Tankerkönig; die App speichert ihn nicht. „Ungefähr“ reicht aus. Ohne Key fragt die App den Standort gar nicht ab; die Google-Maps-Suche nutzt den Standort, den Google Maps selbst kennt.</li>
   <li><strong>Kamera und Dateien:</strong> Belege über die Kamera-App deines Geräts aufnehmen oder aus Galerie und Dateien wählen, ein Logo für den Briefkopf oder eine PDF als Firmen-Vorlage wählen, Backups und Übergabedateien importieren sowie Backups, Übergabedateien, PDF und <abbr title="Comma-separated values">CSV</abbr> speichern oder teilen. Die App nutzt dafür die Dialoge von Android. Die App hat keinen Zugriff auf deine gesamte Galerie oder deinen gesamten Speicher, sondern nur auf die Datei, die du auswählst. Beim Öffnen eines Belegs übergibt Android die Datei an die Anzeige-App deiner Wahl, beim Teilen an die App, die du im Teilen-Dialog wählst.</li>
   <li><strong>Biometrie</strong> (USE_BIOMETRIC): Entsperren der App-Sperre per Fingerabdruck oder Gesicht. Die Prüfung macht ausschließlich Android; die App erhält nur „ja“ oder „nein“ und sieht keine biometrischen Daten. Kommt nur zum Einsatz, wenn du eine PIN gesetzt und Biometrie eingeschaltet hast.</li>
-  <li><strong>Internet:</strong> Tankstellenpreise (Tankerkönig), Kartenkacheln (OpenStreetMap), Google Play Billing, Google-Drive-Backup und Links, die du antippst. Ohne diese Funktionen sendet die App nichts – bis auf den stillen Abgleich deiner Käufe mit Google Play beim App-Start und die gelegentliche Bewertungsbitte über Google Play (<a href="#dritte">Abschnitt 5</a>). Keine Hintergrundabfragen, keine Telemetrie. Android fragt diese Berechtigung nicht ab; sie wird nur für die genannten Funktionen genutzt.</li>
+  <li><strong>Internet:</strong> Tankstellenpreise (Tankerkönig), Kartenkacheln (OpenStreetMap), Google Play Billing, Google-Drive-Backup und Links, die du antippst. Ohne diese Funktionen sendet die App nichts – bis auf den stillen Abgleich deiner Käufe mit Google Play beim App-Start, die Update-Prüfung beim App-Start (abschaltbar) und die gelegentliche Bewertungsbitte über Google Play (<a href="#dritte">Abschnitt 5</a>). Keine Hintergrundabfragen. Eigene Telemetrie nutze ich nicht; welche Nutzungsdaten die Scan-Bibliothek von Google sendet, steht in Abschnitt 5. Android fragt diese Berechtigung nicht ab; sie wird nur für die genannten Funktionen genutzt.</li>
   <li><strong>Netzstatus:</strong> Die App liest nur, ob dein Gerät gerade über WLAN, Kabel oder Mobilfunk verbunden ist, damit das automatische Drive-Backup nur im WLAN läuft. Dazu speichert und sendet die App nichts. Android fragt diese Berechtigung nicht ab.</li>
 </ul>
 
+<h3 id="geraetezugriff">Zugriff auf dein Gerät (§ 25 TDDDG)</h3>
+<p>Die App speichert Informationen auf deinem Gerät – Datenbank, Belege, Einstellungen – und liest sie wieder aus. Das ist technisch nötig, damit die App die Funktionen bereitstellen kann, die du nutzt (§ 25 Abs. 2 Nr. 2 TDDDG), und geschieht nur auf deinem Gerät.</p>
+<p>Eingebundene Google-Bibliotheken greifen zusätzlich auf Informationen deines Geräts zu: der Abgleich deiner Käufe mit Google Play beim Start, die Update-Prüfung und die Scan-Bibliothek ML Kit (<a href="#dritte">Abschnitt 5</a>). Die Update-Prüfung kannst du in den Einstellungen abschalten; die Scan-Bibliothek wird nur tätig, wenn du etwas scannst.</p>
+
 <h2 id="dritte">5. Dienste Dritter</h2>
-<p>Die App bindet keine Werbenetzwerke, Analyse-, Tracking- oder Absturzdienste ein. Daten gehen nur in diesen Fällen an Dritte:</p>
+<p>Ich binde keine Werbenetzwerke und keine Analyse-, Tracking- oder Absturzdienste ein. Daten gehen nur in diesen Fällen an Dritte – dazu gehören auch die technischen Nutzungsdaten, die die Google-Bibliothek beim Scannen sendet:</p>
 
 <h3>Tankerkönig-API (Spritpreise)</h3>
 <dl>
@@ -105,14 +110,14 @@
 <dl>
   <dt>Anbieter</dt><dd>OpenStreetMap Foundation, St John's Innovation Centre, Cowley Road, Cambridge CB4 0WS, Vereinigtes Königreich</dd>
   <dt>Wann</dt><dd>Beim Öffnen der Kartenansicht im Tab „Tanken“ (nur mit Key).</dd>
-  <dt>Übertragene Daten</dt><dd>IP-Adresse, der angezeigte Kartenausschnitt (Koordinaten der geladenen Kacheln), Kennung der App.</dd>
+  <dt>Übertragene Daten</dt><dd>IP-Adresse, Gerätetyp und Betriebssystem, die Kennung der App und der angezeigte Kartenausschnitt (Koordinaten der geladenen Kacheln).</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – Bereitstellung der Funktion, die du ausdrücklich anforderst (Karte öffnen); du kannst sie jederzeit beenden.</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org/wiki/Privacy_Policy</a></dd>
 </dl>
 
 <h3>Google Maps und Karten-App</h3>
 <dl>
-  <dt>Anbieter</dt><dd>Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland</dd>
+  <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
   <dt>Wann</dt><dd>Nur wenn du „Tankstellen in der Nähe“, „Ladestationen in der Nähe“, „Weitere Sorten“ (mit eigenem Tankerkönig-Key), „In Google Maps öffnen“ oder „Navigation“ antippst. Die App öffnet dann Google Maps beziehungsweise die Karten-App deines Geräts. Es kommt nichts in die App zurück.</dd>
   <dt>Übertragene Daten</dt><dd>Der Suchbegriff (z. B. „Aral Tankstelle 24h“), bei einer Station Name und Adresse, bei der Navigation die Koordinaten der Station. Was Google Maps danach verarbeitet (dein Standort, dein Google-Konto), regelt Google.</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – Bereitstellung der Funktion, die du ausdrücklich anforderst (Link antippen); du kannst sie jederzeit beenden.</dd>
@@ -120,30 +125,45 @@
 </dl>
 
 <h3>Google Play Billing (Käufe in der App)</h3>
-<p>Einmalkäufe: Pro-Paket, Einzelkäufe, Trinkgeld – kein Abo. Preise auf der <a href="index.html">Startseite</a>.</p>
+<p>Pro als Abo (monatlich oder jährlich, automatische Verlängerung, Kündigung jederzeit im Google Play Store) und Trinkgeld als Einmalkauf. Preise auf der <a href="index.html">Startseite</a>.</p>
 <dl>
-  <dt>Anbieter</dt><dd>Google Commerce Ltd. (Händler, siehe <a href="impressum.html">Impressum</a>) und Google Ireland Ltd. (datenschutzrechtlich Verantwortlicher), beide Gordon House, Barrow Street, Dublin 4, Irland</dd>
+  <dt>Anbieter</dt><dd>Google Commerce Limited, 70 Sir John Rogerson's Quay, Dublin 2, D02R296, Irland (Verkäufer, siehe <a href="impressum.html">Impressum</a>), und Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (für die Google-Dienste)</dd>
   <dt>Wann</dt><dd>Beim Öffnen der Pro-Seite (Preise laden), beim Kauf, bei „Käufe wiederherstellen“ und beim App-Start (stiller Abgleich der Käufe mit Google Play).</dd>
-  <dt>Übertragene Daten</dt><dd>Zahlung und Zahlungsdaten laufen vollständig bei Google. Die App erhält nur Produkt-ID und Kauf-ID (Bestellnummer oder Kauf-Token) und speichert beides lokal.</dd>
+  <dt>Übertragene Daten</dt><dd>Zahlung und Zahlungsdaten laufen vollständig bei Google. Die App erhält nur Produkt-ID, Kauf-ID (Bestellnummer oder Kauf-Token) und den Stand des Abos (aktiv oder beendet) und speichert das lokal.</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – Abwicklung deines Kaufs</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
 </dl>
 
-<h3>Beleg scannen (Google ML Kit)</h3>
-<p>Beim Scannen eines Tankbelegs liest die App Betrag, Menge, Preis, Datum und km-Stand aus dem Foto. Das passiert vollständig auf deinem Gerät: Das Foto und der erkannte Text verlassen das Gerät nicht, und die App speichert den erkannten Text nicht. Du entscheidest, was übernommen wird.</p>
+<p><strong>Gutscheincode:</strong> Wenn du auf der Pro-Seite einen Gutscheincode eingibst, öffnet die App die Einlöse-Seite von Google Play und übergibt den Code im Link an Google. Geprüft und eingelöst wird er bei Google; die App speichert den Code nicht.</p>
+
+<h3>Beleg, Rechnung und Bestellung scannen (Google ML Kit)</h3>
+<p>Beim Scannen liest die App Text aus einem Foto, einem Screenshot oder einer PDF-Datei: bei einem Tankbeleg Betrag, Menge, Preis, Datum und km-Stand, bei einer Werkstattrechnung Betrag, Datum, Bezeichnung, Werkstatt und Positionen, bei einem Screenshot einer Bestellung Betrag, Datum und Artikel. Das Erkennen passiert auf deinem Gerät: Das Foto, der erkannte Text und das Ergebnis gehen weder an mich noch an Google, und die App speichert den erkannten Text nicht. Du entscheidest, was übernommen wird.</p>
 <dl>
-  <dt>Anbieter</dt><dd>Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland (Google ML Kit)</dd>
-  <dt>Texterkennung</dt><dd>Das Erkennungsmodell ist in der App enthalten und läuft ohne Internetverbindung.</dd>
-  <dt>Dokumentenscanner</dt><dd>Optional bietet die App den Dokumentenscanner von Google an (Kanten erkennen, Perspektive ausgleichen). Er läuft in den Google-Play-Diensten deines Geräts; deren Modul lädt Android beim ersten Benutzen einmalig nach. Das aufgenommene Bild bleibt auf deinem Gerät und geht an die App zurück.</dd>
+  <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland (Google ML Kit)</dd>
+  <dt>Texterkennung</dt><dd>Das Erkennungsmodell ist in der App enthalten; das Erkennen selbst braucht keine Internetverbindung.</dd>
+  <dt>Nutzungsdaten an Google</dt><dd>Die eingebundene Bibliothek ML Kit sendet laut Google technische Daten an Google: Geräteinformationen (Hersteller, Modell, Android-Version und Build, verfügbare Rechenbeschleuniger), Paketname und Version der App, eine Kennung je Installation, die laut Google weder dich noch dein Gerät eindeutig erkennen soll, Leistungswerte wie die Dauer der Erkennung und Einstellungen wie Bildformat und Auflösung. Google nutzt diese Daten, um ML Kit zu betreiben und zu verbessern, überträgt sie verschlüsselt und gibt sie laut eigener Angabe nicht an Dritte weiter. Bilder und erkannter Text gehören nicht dazu. Quelle: <a href="https://developers.google.com/ml-kit/terms">Bedingungen von ML Kit</a>.</dd>
+  <dt>Wann</dt><dd>Nur wenn du „Beleg scannen“ oder „Rechnung scannen“ benutzt.</dd>
+  <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – Bereitstellung der Scan-Funktion, die du ausdrücklich anforderst; die Bibliothek ist dafür technisch nötig (§ 25 Abs. 2 Nr. 2 TDDDG). Du musst die Scan-Funktion nicht nutzen: Alle Werte kannst du auch von Hand eintragen.</dd>
+  <dt>Dokumentenscanner</dt><dd>Optional bietet die App den Dokumentenscanner von Google an (Kanten erkennen, Perspektive ausgleichen). Er läuft in den Google-Play-Diensten deines Geräts; deren Modul lädt Android beim ersten Benutzen einmalig nach. Das aufgenommene Bild bleibt auf deinem Gerät und geht an die App zurück. Für die Google-Play-Dienste gilt zusätzlich die Datenschutzerklärung von Google.</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
 </dl>
 
 <h3>Google Play: Bewertung in der App</h3>
 <p>Nach einem Rangaufstieg oder dem zehnten Eintrag bittet die App die Play-Store-App deines Geräts, ihre Bewertungsabfrage zu zeigen – höchstens alle 60 Tage, nie in Formularen, bei gesperrter App oder während eines Backups.</p>
 <dl>
-  <dt>Anbieter</dt><dd>Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland</dd>
+  <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
   <dt>Wann</dt><dd>Nur im genannten Moment, ohne dass du etwas antippst. Du kannst die Abfrage einfach schließen.</dd>
   <dt>Übertragene Daten</dt><dd>Die App überträgt dabei nichts. Sterne und Text gehen direkt von der Play-Store-App an Google, unter deinem Google-Konto; die App erfährt weder, ob die Abfrage erschien, noch ob oder wie du bewertet hast. Gespeichert wird nur der Zeitpunkt der letzten Anfrage auf deinem Gerät (auch in deinem Backup).</dd>
+  <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
+</dl>
+
+<h3>Google Play: Update-Prüfung</h3>
+<p>Beim App-Start fragt die App über die Play-Store-App deines Geräts, ob es eine neuere Version gibt, und zeigt dann einen Hinweis. Das Update lädt sie erst, wenn du „Jetzt aktualisieren“ antippst.</p>
+<dl>
+  <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
+  <dt>Wann</dt><dd>Einmal je App-Start, ohne dass du etwas antippst – nur wenn die App aus dem Play Store installiert ist. Abschaltbar unter Einstellungen → Daten &amp; Export → „Nach Updates suchen“.</dd>
+  <dt>Übertragene Daten</dt><dd>Die App selbst überträgt dabei keine deiner Eingaben. Die Abfrage läuft zwischen der Play-Store-App und Google unter deinem Google-Konto; welche Gerätedaten Google Play dafür verarbeitet, regelt Google. Die App erfährt nur, ob eine neuere Version bereitsteht.</dd>
+  <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. f DSGVO – mein berechtigtes Interesse, dass du eine aktuelle und fehlerbereinigte Version nutzt; du kannst die Prüfung jederzeit abschalten.</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
 </dl>
 
@@ -159,27 +179,27 @@
 
 <h3>Google-Anmeldung und Google Drive (Drive-Backup, Pro)</h3>
 <dl>
-  <dt>Anbieter</dt><dd>Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland</dd>
-  <dt>Wann</dt><dd>Nur wenn du unter „Backup &amp; Export“ ein Google-Konto verbindest; danach bei „Jetzt sichern“, beim automatischen Backup (nur im WLAN, nur bei geöffneter App) und beim Wiederherstellen.</dd>
+  <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
+  <dt>Wann</dt><dd>Nur wenn du unter Einstellungen → Daten &amp; Export → Backup ein Google-Konto verbindest; danach bei „Jetzt sichern“, beim automatischen Backup (nur im WLAN, nur bei geöffneter App) und beim Wiederherstellen.</dd>
   <dt>Übertragene Daten</dt><dd>Bei der Anmeldung erhält die App von Google die E-Mail-Adresse und den Anzeigenamen deines Kontos (Standard-Anmeldedaten) sowie ein zeitlich begrenztes Zugriffsrecht für den Bereich drive.appdata (App-eigener Ordner); hochgeladen werden die verschlüsselten Backup-Dateien (Datenbank-Stand und Belege). Lokal speichert die App die E-Mail-Adresse des Kontos, den Schalter für die Automatik, den Zeitpunkt der letzten Sicherung, den letzten Fehler und ob Änderungen offen sind (<a href="#app">Abschnitt 3</a>).</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – du beauftragst die Sicherung (Pro-Funktion, nur auf Wunsch)</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
 </dl>
 
 <p>Links in der App – etwa „Key beantragen“ bei Tankerkönig oder die Lizenzhinweise – öffnen sich in deinem Browser. Dort gilt die Datenschutzerklärung der jeweiligen Seite.</p>
-<p>Bei Google-Diensten können Daten in die USA gelangen. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Die OpenStreetMap Foundation sitzt im Vereinigten Königreich; dafür besteht ein Angemessenheitsbeschluss der EU-Kommission. Die Kacheln liefert sie laut ihrer Datenschutzerklärung über ein Content-Delivery-Netz (Fastly) aus, dessen Server auch außerhalb der EU stehen können. Für Daten bei Google, Tankerkönig oder OpenStreetMap wende dich bitte an den jeweiligen Anbieter; ich habe darauf keinen Zugriff.</p>
+<p>Bei Google-Diensten können Daten in die USA gelangen. Google gibt an, nach dem EU-US Data Privacy Framework zertifiziert zu sein; dafür besteht ein Angemessenheitsbeschluss der EU-Kommission. Das Gericht der EU hat eine Klage gegen diesen Beschluss am 3. September 2025 abgewiesen; ein Rechtsmittel beim Europäischen Gerichtshof ist anhängig. Die OpenStreetMap Foundation sitzt im Vereinigten Königreich. Dafür gilt ein Angemessenheitsbeschluss der EU-Kommission, den sie im Dezember 2025 bis zum 27. Dezember 2031 verlängert hat. Die Kacheln liefert die OpenStreetMap Foundation laut ihrer Datenschutzerklärung über das weltweite Netz eines Content-Delivery-Anbieters aus; dabei werden unter anderem deine IP-Adresse, dein Gerätetyp und dein Betriebssystem protokolliert. Für Daten bei Google, Tankerkönig oder OpenStreetMap wende dich bitte an den jeweiligen Anbieter; ich habe darauf keinen Zugriff.</p>
 <p>Spritpreise: Tankerkönig.de (<abbr title="Creative Commons Namensnennung 4.0 International">CC BY 4.0</abbr>), Daten der Markttransparenzstelle für Kraftstoffe. Karte: © OpenStreetMap-Mitwirkende.</p>
 
 <h2 id="drive">6. Google-Drive-Backup im Detail (Pro)</h2>
 <ul>
-  <li><strong>Nur auf Wunsch.</strong> Nichts passiert, bevor du unter „Backup &amp; Export“ ein Google-Konto verbindest. Die Anmeldung läuft über Google; die App sieht dein Passwort nicht.</li>
+  <li><strong>Nur auf Wunsch.</strong> Nichts passiert, bevor du unter Einstellungen → Daten &amp; Export → Backup ein Google-Konto verbindest. Die Anmeldung läuft über Google; die App sieht dein Passwort nicht.</li>
   <li><strong>Umfang drive.appdata.</strong> Die App erhält nur Zugriff auf ihren eigenen, versteckten Ordner in deinem Google Drive. Deine übrigen Dateien kann sie weder sehen noch ändern. Den Ordner siehst du in Drive nur als Speicherverbrauch unter Einstellungen → Apps verwalten.</li>
   <li><strong>Was die App von Google bekommt.</strong> E-Mail-Adresse und Anzeigename deines Google-Kontos, um dir das verbundene Konto anzuzeigen, und einen Zugriffsschlüssel für den App-Ordner. Die App nutzt diese Daten ausschließlich für das Backup, gibt sie an niemanden weiter und speichert nur die E-Mail-Adresse. Die Nutzung von Daten aus Google-APIs richtet sich nach der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.</li>
   <li><strong>Was gesichert wird:</strong> der Datenbank-Stand – Fahrzeuge, Einträge, Erinnerungen, Reifen, technische Daten, Teilelager, Statistik-Daten, Logbuch, Kostenteilung, Favoriten und Preisalarme, Fuchs-Punkte, Firmen-Vorlagen und Einstellungen einschließlich Briefkopf und eines eingetragenen Tankerkönig-Keys – sowie deine Belegdateien und die PDF-Dateien deiner Firmen-Vorlagen. Nicht enthalten: App-Sperre, Drive-Einstellungen, Käufe. Es bleiben die letzten drei Datenbank-Stände; ältere löscht der nächste Lauf. Belege werden einmal hochgeladen; Belege, die du in der App löschst, werden beim nächsten Lauf auch in Drive entfernt.</li>
   <li><strong>Verschlüsselung.</strong> Jede Datei ist wie ein lokales Backup mit AES-256-GCM und einem in der App eingebauten Schlüssel verschlüsselt. Das schützt vor zufälligem Mitlesen, zum Beispiel wenn jemand die Dateien herunterlädt. Es ist kein Schutz vor einem gezielten Angriff: Wer die App auseinandernimmt, kann den Schlüssel auslesen. Google speichert die Dateien verschlüsselt in deinem Konto.</li>
   <li><strong>Wann.</strong> „Jetzt sichern“ läuft sofort. „Automatisch sichern“ läuft nur im WLAN (oder per Kabel) und nur, solange die App geöffnet ist. Es sichert etwa zwei Minuten nach der letzten Änderung, außerdem beim Start und bei Rückkehr in die App, wenn Änderungen offen sind oder die letzte Sicherung älter als 24 Stunden ist. Kein Hintergrunddienst, nie ein Anmeldedialog ohne dein Zutun.</li>
   <li><strong>Wiederherstellen.</strong> Auf demselben oder einem neuen Handy mit demselben Google-Konto: Stand wählen, bestätigen, die Datenbank wird ersetzt und die Belege werden nachgeladen.</li>
-  <li><strong>Trennen.</strong> Jederzeit unter „Backup &amp; Export“ → Konto trennen. Die App meldet sich ab und vergisst Konto und Stand; die Dateien in Drive bleiben.</li>
+  <li><strong>Trennen.</strong> Jederzeit unter Einstellungen → Daten &amp; Export → Backup → Konto trennen. Die App meldet sich ab und vergisst Konto und Stand; die Dateien in Drive bleiben.</li>
   <li><strong>Löschen in Drive.</strong> Google Drive → Einstellungen → Apps verwalten → Servicefuchs → ausgeblendete App-Daten löschen. Den Zugriff der App auf dein Konto kannst du außerdem in deinem Google-Konto unter „Drittanbieter-Apps mit Kontozugriff“ entziehen.</li>
 </ul>
 
@@ -190,12 +210,13 @@
   <li><strong>PDF, Excel und CSV:</strong> Dokumentation, Verkaufsschild (Verkaufsmappe), Excel-Tabelle, Fahrtenbuch (Export des Logbuchs, auch als CSV), Kaufvertrag und ausgefüllte Firmen-Vorlagen sind <strong>unverschlüsselt</strong>. Das Verkaufsschild enthält nur, was du dafür eingibst (zum Beispiel Preis, Name, Telefonnummer, Ort, Link); diese Angaben speichert die App nicht. Der QR-Code enthält deinen Link oder deine Telefonnummer, sonst nichts. Die technischen Daten der Experten-Ecke stehen nur darin, wenn du sie einschaltest. Mit Pro steht dein Briefkopf im PDF, und die Excel-Tabelle kann die Kostenteilung mit den Namen der Beteiligten enthalten.</li>
   <li><strong>Kaufvertrag:</strong> Das PDF enthält die Angaben, die du für Verkäufer und Käufer einträgst – Namen und Anschriften, wenn angegeben auch Ausweisnummer und Telefon –, dazu Fahrzeugdaten, Kaufpreis und Übergabe. Es enthält damit Daten einer anderen Person, die du mit dem PDF weitergibst. Die App speichert diese Angaben nicht: Sie stehen nur im erzeugten PDF, nicht in der Datenbank, im Backup, im Drive-Backup oder in der Übergabedatei.</li>
   <li><strong>Ausgefüllte Firmen-Vorlagen (Pro):</strong> deine Vorlage mit den Fahrzeugdaten der platzierten Felder (zum Beispiel Kennzeichen, Fahrgestellnummer, km-Stand) und dem Namen aus dem Briefkopf. Das ausgefüllte PDF speichert die App nicht; nur die Vorlage selbst bleibt (<a href="#app">Abschnitt 3</a>).</li>
+  <li><strong>Import aus einer anderen App:</strong> Wählst du die Exportdatei einer anderen App aus (zum Beispiel Car Notes), liest die App sie auf deinem Gerät, zeigt dir eine Vorschau und legt daraus Fahrzeug, Einträge und Erinnerungen an. Die Datei geht dabei an niemanden.</li>
   <li><strong>Dein Speicherort, deine Verantwortung:</strong> Du wählst im Android-Dateidialog oder im Teilen-Dialog, wo eine Datei landet. Speicherst du sie in einer Cloud (etwa Google Drive oder Dropbox) oder sendest sie per Messenger oder E-Mail, gilt die Datenschutzerklärung dieses Anbieters. Ich erhalte diese Dateien nicht.</li>
 </ul>
 
 <h2 id="widget-sperre">8. Homescreen-Widgets und App-Sperre</h2>
 <h3>Homescreen-Widgets</h3>
-<p>Das Widget „Nächster Service“ zeigt auf deinem Startbildschirm den Titel der dringendsten Erinnerung, den Fahrzeugnamen, die Fälligkeit (Datum oder Kilometer) und weitere Termine. Weitere Widgets zeigen die nächsten Termine aller Fahrzeuge („Termine“), den km-Stand („Kilometerstand“), die letzte Tankung oder Ladung mit Durchschnittsverbrauch und Durchschnittspreis („Tanken &amp; Verbrauch“) und die Ausgaben des laufenden Monats („Kosten Monat“) des aktiven Fahrzeugs; der „Schnellzugriff“ zeigt nur Knöpfe. Die App schreibt diese Angaben nach Änderungen in den Widget-Speicher deines Geräts; sie verlassen das Gerät nicht. Die Widgets zeigen diese Angaben auch, wenn die App-Sperre aktiv ist. Wenn du das nicht möchtest, lege die Widgets nicht an oder entferne sie vom Startbildschirm. Ein Formular, das du über ein Widget öffnest (zum Beispiel Tanken), erscheint erst nach dem Entsperren. Ohne Pro zeigen die Widgets nur einen Hinweis.</p>
+<p>Das Widget „Nächster Service“ zeigt auf deinem Startbildschirm den Titel der dringendsten Erinnerung, den Fahrzeugnamen, die Fälligkeit (Datum oder Kilometer) und weitere Termine. Weitere Widgets zeigen die nächsten Termine aller Fahrzeuge („Termine“), den km-Stand („Kilometerstand“), die letzte Tankung oder Ladung mit Durchschnittsverbrauch und Durchschnittspreis („Tanken &amp; Verbrauch“) und die Ausgaben des laufenden Monats („Kosten Monat“) des aktiven Fahrzeugs; der „Schnellzugriff“ zeigt nur Knöpfe. Die App schreibt diese Angaben nach Änderungen in den Widget-Speicher deines Geräts; sie verlassen das Gerät nicht. Die Widgets zeigen diese Angaben auch, wenn die App-Sperre aktiv ist. Wenn du das nicht möchtest, lege die Widgets nicht an oder entferne sie vom Startbildschirm. Ein Formular, das du über ein Widget öffnest (zum Beispiel Tanken), erscheint erst nach dem Entsperren.</p>
 <h3>App-Sperre</h3>
 <ul>
   <li>Die PIN (4 bis 8 Ziffern) speichert die App nur als gesalzenen Hash (PBKDF2-HMAC-SHA256). Aus dem Hash lässt sich die PIN nicht zurückrechnen; die App kann sie dir nicht anzeigen.</li>
@@ -208,10 +229,10 @@
 
 <h2 id="loeschen">9. Löschen deiner Daten</h2>
 <ul>
-  <li><strong>In der App:</strong> Einträge, Belege, Fahrzeuge (mit allem, was dazugehört, inklusive Belegdateien), Fahrten, Reifensätze, Erinnerungen, Firmen-Vorlagen (mit ihrer PDF-Datei), Favoriten und Preisalarme löschst du direkt. Den Tankerkönig-Key und den Briefkopf entfernst du in den Einstellungen, die PIN unter „Sicherheit“, das Google-Konto unter „Backup &amp; Export“.</li>
+  <li><strong>In der App:</strong> Einträge, Belege, Fahrzeuge (mit allem, was dazugehört, inklusive Belegdateien), Fahrten, Reifensätze, Erinnerungen, Firmen-Vorlagen (mit ihrer PDF-Datei), Favoriten und Preisalarme löschst du direkt. Den Tankerkönig-Key und den Briefkopf entfernst du in den Einstellungen, die PIN unter „Sicherheit“, das Google-Konto unter Einstellungen → Daten &amp; Export → Backup.</li>
   <li><strong>Deinstallation:</strong> Beim Deinstallieren löscht Android alle Daten der App auf dem Gerät – Datenbank, Belege, Einstellungen und Widget-Daten.</li>
   <li><strong>Google Drive:</strong> Die Backup-Dateien bleiben nach dem Trennen und nach der Deinstallation in deinem Drive. Du löschst sie unter Google Drive → Einstellungen → Apps verwalten → Servicefuchs.</li>
-  <li><strong>Käufe:</strong> Käufe sind an dein Google-Konto gebunden und bleiben bei Google. Erstattungen laufen über Google Play. Ich kann Kaufdaten bei Google weder einsehen noch löschen.</li>
+  <li><strong>Käufe:</strong> Käufe sind an dein Google-Konto gebunden und bleiben bei Google. Abos verwaltest und kündigst du im Google Play Store; Erstattungen laufen über Google Play. Ich kann Kaufdaten bei Google weder einsehen noch löschen.</li>
   <li><strong>Dateien außerhalb der App:</strong> Backups, Übergabedateien und Exporte, die du gespeichert oder verschickt hast, löschst du dort selbst.</li>
   <li><strong>Bei mir:</strong> Es gibt nichts zu löschen, weil ich keine Daten von dir habe – außer E-Mails, die du mir schreibst (siehe <a href="#webseite">Abschnitt 10</a>).</li>
 </ul>
@@ -219,11 +240,11 @@
 <h2 id="webseite">10. Diese Webseite</h2>
 <h3>Hosting bei GitHub Pages</h3>
 <p>Diese Webseite liegt auf GitHub Pages, einem Dienst der GitHub Inc., 88 Colin P. Kelly Jr. St, San Francisco, CA 94107, USA. Beim Aufruf verarbeitet GitHub technisch notwendige Daten in Server-Logs: deine IP-Adresse, den Zeitpunkt des Abrufs, die abgerufene Seite, Browser und Betriebssystem (User-Agent) sowie die zuvor besuchte Seite, wenn dein Browser sie sendet (Referrer). GitHub braucht diese Daten, um die Seite auszuliefern und den Dienst abzusichern.</p>
-<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: mein berechtigtes Interesse, die Seite sicher und zuverlässig zu betreiben. Dabei werden Daten in die USA übermittelt. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert; dafür besteht ein Angemessenheitsbeschluss der EU-Kommission. Datenschutzerklärung von GitHub: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Wie lange GitHub die Logs aufbewahrt, legt GitHub fest.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO: mein berechtigtes Interesse, die Seite sicher und zuverlässig zu betreiben. GitHub speichert laut eigener Angabe deine IP-Adresse aus Sicherheitsgründen, auch wenn du nicht bei GitHub angemeldet bist. Dabei werden Daten in die USA übermittelt. GitHub erklärt in seiner Datenschutzerklärung, nach dem EU-US Data Privacy Framework zertifiziert zu sein; dafür besteht ein Angemessenheitsbeschluss der EU-Kommission. Datenschutzerklärung von GitHub: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Wie lange GitHub die Logs aufbewahrt, legt GitHub fest.</p>
 <h3>Keine Cookies, nichts von Dritten</h3>
 <p>Die Seite setzt keine Cookies, nutzt keinen lokalen Speicher im Browser, lädt keine Schriften, Skripte oder Bilder von Dritten und hat kein Kontaktformular. Es gibt keine Analyse- oder Tracking-Werkzeuge.</p>
-<h3>Kontakt per E-Mail</h3>
-<p>Wenn du mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a> schreibst, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht nur, um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um deinen Kauf oder die Nutzung der App geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, Anfragen zu beantworten). Mein E-Mail-Postfach wird von einem E-Mail-Anbieter betrieben; dort wird deine Nachricht gespeichert. Für Google-Dienste gilt <a href="#dritte">Abschnitt 5</a> (EU-US Data Privacy Framework). Ich lösche die Nachricht, sobald dein Anliegen erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.</p>
+<h3>Kontakt per E-Mail oder Telefon</h3>
+<p>Wenn du mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a> schreibst, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht nur, um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um deinen Kauf oder die Nutzung der App geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, Anfragen zu beantworten). Mein E-Mail-Postfach wird von einem E-Mail-Anbieter betrieben; dort wird deine Nachricht gespeichert. Für Google-Dienste gilt <a href="#dritte">Abschnitt 5</a> (EU-US Data Privacy Framework). Ich lösche die Nachricht, sobald dein Anliegen erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht. Rufst du mich unter der Nummer aus dem Impressum an, verarbeite ich deine Telefonnummer und das, was du mir sagst, ebenfalls nur, um dein Anliegen zu beantworten.</p>
 
 <h2 id="rechte">11. Deine Rechte</h2>
 <p>Nach der DSGVO hast du gegenüber dem Verantwortlichen diese Rechte:</p>
@@ -231,14 +252,14 @@
   <li>Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).</li>
   <li>Soweit eine Verarbeitung auf deiner Einwilligung beruht, kannst du sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO).</li>
 </ul>
-<p><strong>Widerspruchsrecht:</strong> Soweit ich Daten auf Grundlage berechtigter Interessen verarbeite (Art. 6 Abs. 1 lit. f DSGVO – Server-Logs beim Aufruf dieser Seite, Beantwortung allgemeiner E-Mail-Anfragen), kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit Widerspruch einlegen (Art. 21 DSGVO). Schreib dazu an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a>.</p>
-<p>Wichtig: Ich habe in der Regel keine Daten von dir, weil alles auf deinem Gerät bleibt. Auskunft, Berichtigung und Löschung erledigst du deshalb selbst in der App (<a href="#loeschen">Abschnitt 9</a>); ein Backup oder CSV-Export ist deine Datenübertragbarkeit. Für Daten bei Google, Tankerkönig, OpenStreetMap oder GitHub wendest du dich an den jeweiligen Anbieter. Für alles, was ich doch habe – zum Beispiel deine E-Mail an mich – schreib mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a>.</p>
+<p><strong>Widerspruchsrecht:</strong> Soweit ich Daten auf Grundlage berechtigter Interessen verarbeite (Art. 6 Abs. 1 lit. f DSGVO – Server-Logs beim Aufruf dieser Seite, Beantwortung allgemeiner E-Mail-Anfragen, Update-Prüfung der App), kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit Widerspruch einlegen (Art. 21 DSGVO). Schreib dazu an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a>.</p>
+<p>Wichtig: Ich habe in der Regel keine Daten von dir, weil alles auf deinem Gerät bleibt. Auskunft, Berichtigung und Löschung erledigst du deshalb selbst in der App (<a href="#loeschen">Abschnitt 9</a>); ein Backup oder Excel-Export ist deine Datenübertragbarkeit. Für Daten bei Google, Tankerkönig, OpenStreetMap oder GitHub wendest du dich an den jeweiligen Anbieter. Für alles, was ich doch habe – zum Beispiel deine E-Mail an mich – schreib mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a>.</p>
 <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Zuständig für mich ist das Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (<abbr title="Unabhängiges Landeszentrum für Datenschutz">ULD</abbr>), Holstenstraße 98, 24103 Kiel, <a href="https://www.datenschutzzentrum.de/">www.datenschutzzentrum.de</a>. Du kannst dich auch an die Aufsichtsbehörde deines Wohnorts wenden.</p>
 <p>Eine automatisierte Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO) findet nicht statt. Du bist weder gesetzlich noch vertraglich verpflichtet, mir Daten bereitzustellen; ohne deine E-Mail-Adresse kann ich eine Anfrage lediglich nicht beantworten.</p>
 
 <h2 id="aenderungen">12. Änderungen dieser Erklärung</h2>
 <p>Wenn die App neue Funktionen bekommt oder sich Dienste Dritter ändern, passe ich diese Erklärung an. Die aktuelle Fassung findest du immer auf dieser Seite, über den Link im Play Store und in der App unter Einstellungen → Über. Das Datum der letzten Änderung steht hier:</p>
-<p><strong>Stand: 15. November 2026</strong></p>
+<p><strong>Stand: 23. November 2026</strong></p>
   </main>
 
   <footer>
