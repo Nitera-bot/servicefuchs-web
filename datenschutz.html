@@ -34,11 +34,11 @@
 
 <h2 id="kurz">2. Das Wichtigste in Kürze</h2>
 <ul>
-  <li>Alle deine Daten liegen nur auf deinem Gerät. Es gibt keinen Server des Anbieters.</li>
-  <li>Es gibt kein Nutzerkonto. Du musst dich nirgends registrieren.</li>
+  <li>Deine Fahrzeugdaten liegen nur auf deinem Gerät, nicht auf einem Server von mir.</li>
+  <li>Du brauchst kein Konto. Wer möchte, kann freiwillig eins anlegen; dann speichert mein Server deine E-Mail-Adresse und Angaben zur Anmeldung, aber keine Fahrzeugdaten (<a href="#konto">Abschnitt 5</a>).</li>
   <li>Ich erhalte deine Daten nicht – weder Fahrzeuge noch Einträge, Belege oder deinen Standort.</li>
   <li>Keine Werbebanner und keine Tracking-, Analyse- oder Absturzdienste von mir. Die Google-Bibliothek für das Scannen (ML Kit) sendet aber technische Nutzungs- und Leistungsdaten an Google – keine Bilder und keinen erkannten Text (<a href="#dritte">Abschnitt 5</a>). Einzige Anzeige: ein gekennzeichneter Link zu einem Versicherungsvergleich (<a href="#versicherungsvergleich">Abschnitt 5</a>).</li>
-  <li>Daten verlassen dein Gerät nur für Funktionen, die du nutzt oder eingeschaltet hast: Tankstellensuche mit eigenem Key (dazu die Prüfung deiner Preisalarme beim App-Start, wenn du welche angelegt hast), Kartenansicht, Google Maps, Kauf über Google Play, Google-Drive-Backup (auch automatisch, wenn du die Automatik einschaltest), Backup, Übergabe oder Export als Datei. Einzige Ausnahmen ohne dein Zutun: Beim App-Start fragt die App Google Play still ab, welche Käufe zu deinem Google-Konto gehören und ob es eine neuere Version der App gibt (abschaltbar), und gelegentlich bittet sie die Play-Store-App deines Geräts um eine Bewertung (<a href="#dritte">Abschnitt 5</a>).</li>
+  <li>Daten verlassen dein Gerät nur für Funktionen, die du nutzt oder eingeschaltet hast: Tankstellensuche mit eigenem Key (dazu die Prüfung deiner Preisalarme beim App-Start, wenn du welche angelegt hast), Kartenansicht, Google Maps, Kauf über Google Play, Google-Drive-Backup (auch automatisch, wenn du die Automatik einschaltest), das freiwillige Konto, Backup, Übergabe oder Export als Datei. Einzige Ausnahmen ohne dein Zutun: Beim App-Start fragt die App Google Play still ab, welche Käufe zu deinem Google-Konto gehören und ob es eine neuere Version der App gibt (abschaltbar), und gelegentlich bittet sie die Play-Store-App deines Geräts um eine Bewertung (<a href="#dritte">Abschnitt 5</a>).</li>
   <li>Diese Webseite setzt keine Cookies und lädt nichts von Dritten.</li>
 </ul>
 
@@ -161,7 +161,7 @@
 <p>Beim App-Start fragt die App über die Play-Store-App deines Geräts, ob es eine neuere Version gibt, und zeigt dann einen Hinweis. Das Update lädt sie erst, wenn du „Jetzt aktualisieren“ antippst.</p>
 <dl>
   <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
-  <dt>Wann</dt><dd>Einmal je App-Start, ohne dass du etwas antippst – nur wenn die App aus dem Play Store installiert ist. Abschaltbar unter Einstellungen → Daten &amp; Export → „Nach Updates suchen“.</dd>
+  <dt>Wann</dt><dd>Einmal je App-Start, ohne dass du etwas antippst – nur wenn die App aus dem Play Store installiert ist. Abschaltbar unter Einstellungen → Hilfe &amp; Info → „Nach Updates suchen“.</dd>
   <dt>Übertragene Daten</dt><dd>Die App selbst überträgt dabei keine deiner Eingaben. Die Abfrage läuft zwischen der Play-Store-App und Google unter deinem Google-Konto; welche Gerätedaten Google Play dafür verarbeitet, regelt Google. Die App erfährt nur, ob eine neuere Version bereitsteht.</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. f DSGVO – mein berechtigtes Interesse, dass du eine aktuelle und fehlerbereinigte Version nutzt; du kannst die Prüfung jederzeit abschalten.</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
@@ -177,10 +177,22 @@
   <dt>Datenschutzerklärung</dt><dd><a href="https://www.tarifcheck.de/datenschutz/">tarifcheck.de/datenschutz</a></dd>
 </dl>
 
+<h3 id="konto">Freiwilliges ServiceFuchs-Konto</h3>
+<p>Unter Einstellungen → Backup &amp; Wiederherstellen → Konto kannst du ein Konto anlegen. Es ist die Grundlage für die geplante Webversion und Synchronisierung. Ohne Konto funktioniert die App genauso.</p>
+<dl>
+  <dt>Anbieter</dt><dd>Ich selbst, mit einem Server unter nitera.net bei Cloudflare, Inc. (USA); die Datenbank liegt in der EU. Codes per E-Mail verschickt in meinem Auftrag Resend (Plus Five Five, Inc., USA).</dd>
+  <dt>Wann</dt><dd>Nur wenn du dich anmeldest, ein Konto anlegst, dein Passwort änderst, dich abmeldest oder das Konto löschst; bist du angemeldet, außerdem beim Öffnen der Seite „Konto“. Nie beim App-Start.</dd>
+  <dt>Übertragene Daten</dt><dd>Mit Passwort: E-Mail-Adresse und ein Prüfwert deines Passworts (das Passwort selbst verlässt dein Gerät nicht), beim Anlegen oder Ändern auch die App-Sprache und der Code aus der E-Mail. Mit Google: ein von Google unterschriebener Ausweis mit E-Mail-Adresse, Kennung deines Google-Kontos und eventuell Name und Profilbild; Name und Bild speichere ich nicht. Dazu bei jeder Verbindung technisch nötig deine IP-Adresse. Keine Fahrzeuge, Einträge oder Belege.</dd>
+  <dt>Auf deinem Gerät</dt><dd>E-Mail-Adresse, Art der Anmeldung, Datum des Kontos und der Anmeldeschlüssel, bis du dich abmeldest. Sie stehen in keinem Backup.</dd>
+  <dt>Dauer und Löschen</dt><dd>Das Konto bleibt, bis du es löschst: in der App unter „Konto“ oder auf <a href="https://nitera.net/konto">nitera.net/konto</a>. Eine Anmeldung in der App läuft ohne Nutzung nach 180 Tagen ab.</dd>
+  <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – das Konto, das du anlegst; für den Schutz vor Missbrauch Art. 6 Abs. 1 lit. f DSGVO</dd>
+  <dt>Datenschutzerklärung</dt><dd>Alle Einzelheiten zum Konto: <a href="https://nitera.net/datenschutz">nitera.net/datenschutz</a>, Punkt 5</dd>
+</dl>
+
 <h3>Google-Anmeldung und Google Drive (Drive-Backup, Pro)</h3>
 <dl>
   <dt>Anbieter</dt><dd>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</dd>
-  <dt>Wann</dt><dd>Nur wenn du unter Einstellungen → Daten &amp; Export → Backup ein Google-Konto verbindest; danach bei „Jetzt sichern“, beim automatischen Backup (nur im WLAN, nur bei geöffneter App) und beim Wiederherstellen.</dd>
+  <dt>Wann</dt><dd>Nur wenn du unter Einstellungen → Backup &amp; Wiederherstellen → Backup ein Google-Konto verbindest; danach bei „Jetzt sichern“, beim automatischen Backup (nur im WLAN, nur bei geöffneter App) und beim Wiederherstellen.</dd>
   <dt>Übertragene Daten</dt><dd>Bei der Anmeldung erhält die App von Google die E-Mail-Adresse und den Anzeigenamen deines Kontos (Standard-Anmeldedaten) sowie ein zeitlich begrenztes Zugriffsrecht für den Bereich drive.appdata (App-eigener Ordner); hochgeladen werden die verschlüsselten Backup-Dateien (Datenbank-Stand und Belege). Lokal speichert die App die E-Mail-Adresse des Kontos, den Schalter für die Automatik, den Zeitpunkt der letzten Sicherung, den letzten Fehler und ob Änderungen offen sind (<a href="#app">Abschnitt 3</a>).</dd>
   <dt>Rechtsgrundlage</dt><dd>Art. 6 Abs. 1 lit. b DSGVO – du beauftragst die Sicherung (Pro-Funktion, nur auf Wunsch)</dd>
   <dt>Datenschutzerklärung</dt><dd><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
@@ -192,14 +204,14 @@
 
 <h2 id="drive">6. Google-Drive-Backup im Detail (Pro)</h2>
 <ul>
-  <li><strong>Nur auf Wunsch.</strong> Nichts passiert, bevor du unter Einstellungen → Daten &amp; Export → Backup ein Google-Konto verbindest. Die Anmeldung läuft über Google; die App sieht dein Passwort nicht.</li>
+  <li><strong>Nur auf Wunsch.</strong> Nichts passiert, bevor du unter Einstellungen → Backup &amp; Wiederherstellen → Backup ein Google-Konto verbindest. Die Anmeldung läuft über Google; die App sieht dein Passwort nicht.</li>
   <li><strong>Umfang drive.appdata.</strong> Die App erhält nur Zugriff auf ihren eigenen, versteckten Ordner in deinem Google Drive. Deine übrigen Dateien kann sie weder sehen noch ändern. Den Ordner siehst du in Drive nur als Speicherverbrauch unter Einstellungen → Apps verwalten.</li>
   <li><strong>Was die App von Google bekommt.</strong> E-Mail-Adresse und Anzeigename deines Google-Kontos, um dir das verbundene Konto anzuzeigen, und einen Zugriffsschlüssel für den App-Ordner. Die App nutzt diese Daten ausschließlich für das Backup, gibt sie an niemanden weiter und speichert nur die E-Mail-Adresse. Die Nutzung von Daten aus Google-APIs richtet sich nach der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.</li>
   <li><strong>Was gesichert wird:</strong> der Datenbank-Stand – Fahrzeuge, Einträge, Erinnerungen, Reifen, technische Daten, Teilelager, Statistik-Daten, Logbuch, Kostenteilung, Favoriten und Preisalarme, Fuchs-Punkte, Firmen-Vorlagen und Einstellungen einschließlich Briefkopf und eines eingetragenen Tankerkönig-Keys – sowie deine Belegdateien und die PDF-Dateien deiner Firmen-Vorlagen. Nicht enthalten: App-Sperre, Drive-Einstellungen, Käufe. Es bleiben die letzten drei Datenbank-Stände; ältere löscht der nächste Lauf. Belege werden einmal hochgeladen; Belege, die du in der App löschst, werden beim nächsten Lauf auch in Drive entfernt.</li>
   <li><strong>Verschlüsselung.</strong> Jede Datei ist wie ein lokales Backup mit AES-256-GCM und einem in der App eingebauten Schlüssel verschlüsselt. Das schützt vor zufälligem Mitlesen, zum Beispiel wenn jemand die Dateien herunterlädt. Es ist kein Schutz vor einem gezielten Angriff: Wer die App auseinandernimmt, kann den Schlüssel auslesen. Google speichert die Dateien verschlüsselt in deinem Konto.</li>
   <li><strong>Wann.</strong> „Jetzt sichern“ läuft sofort. „Automatisch sichern“ läuft nur im WLAN (oder per Kabel) und nur, solange die App geöffnet ist. Es sichert etwa zwei Minuten nach der letzten Änderung, außerdem beim Start und bei Rückkehr in die App, wenn Änderungen offen sind oder die letzte Sicherung älter als 24 Stunden ist. Kein Hintergrunddienst, nie ein Anmeldedialog ohne dein Zutun.</li>
   <li><strong>Wiederherstellen.</strong> Auf demselben oder einem neuen Handy mit demselben Google-Konto: Stand wählen, bestätigen, die Datenbank wird ersetzt und die Belege werden nachgeladen.</li>
-  <li><strong>Trennen.</strong> Jederzeit unter Einstellungen → Daten &amp; Export → Backup → Konto trennen. Die App meldet sich ab und vergisst Konto und Stand; die Dateien in Drive bleiben.</li>
+  <li><strong>Trennen.</strong> Jederzeit unter Einstellungen → Backup &amp; Wiederherstellen → Backup → Konto trennen. Die App meldet sich ab und vergisst Konto und Stand; die Dateien in Drive bleiben.</li>
   <li><strong>Löschen in Drive.</strong> Google Drive → Einstellungen → Apps verwalten → Servicefuchs → ausgeblendete App-Daten löschen. Den Zugriff der App auf dein Konto kannst du außerdem in deinem Google-Konto unter „Drittanbieter-Apps mit Kontozugriff“ entziehen.</li>
 </ul>
 
@@ -229,12 +241,13 @@
 
 <h2 id="loeschen">9. Löschen deiner Daten</h2>
 <ul>
-  <li><strong>In der App:</strong> Einträge, Belege, Fahrzeuge (mit allem, was dazugehört, inklusive Belegdateien), Fahrten, Reifensätze, Erinnerungen, Firmen-Vorlagen (mit ihrer PDF-Datei), Favoriten und Preisalarme löschst du direkt. Den Tankerkönig-Key und den Briefkopf entfernst du in den Einstellungen, die PIN unter „Sicherheit“, das Google-Konto unter Einstellungen → Daten &amp; Export → Backup.</li>
+  <li><strong>In der App:</strong> Einträge, Belege, Fahrzeuge (mit allem, was dazugehört, inklusive Belegdateien), Fahrten, Reifensätze, Erinnerungen, Firmen-Vorlagen (mit ihrer PDF-Datei), Favoriten und Preisalarme löschst du direkt. Den Tankerkönig-Key und den Briefkopf entfernst du in den Einstellungen, die PIN unter „Sicherheit“, das Google-Konto unter Einstellungen → Backup &amp; Wiederherstellen → Backup.</li>
   <li><strong>Deinstallation:</strong> Beim Deinstallieren löscht Android alle Daten der App auf dem Gerät – Datenbank, Belege, Einstellungen und Widget-Daten.</li>
   <li><strong>Google Drive:</strong> Die Backup-Dateien bleiben nach dem Trennen und nach der Deinstallation in deinem Drive. Du löschst sie unter Google Drive → Einstellungen → Apps verwalten → Servicefuchs.</li>
   <li><strong>Käufe:</strong> Käufe sind an dein Google-Konto gebunden und bleiben bei Google. Abos verwaltest und kündigst du im Google Play Store; Erstattungen laufen über Google Play. Ich kann Kaufdaten bei Google weder einsehen noch löschen.</li>
   <li><strong>Dateien außerhalb der App:</strong> Backups, Übergabedateien und Exporte, die du gespeichert oder verschickt hast, löschst du dort selbst.</li>
   <li><strong>Bei mir:</strong> Es gibt nichts zu löschen, weil ich keine Daten von dir habe – außer E-Mails, die du mir schreibst (siehe <a href="#webseite">Abschnitt 10</a>).</li>
+  <li><strong>Konto (wenn du eins hast):</strong> Einstellungen → Backup &amp; Wiederherstellen → Konto → „Konto löschen“, oder ohne App auf <a href="https://nitera.net/konto">nitera.net/konto</a>. Es wird sofort aus der laufenden Datenbank gelöscht; in den Sicherungen von Cloudflare kann es noch bis zu 30 Tage stehen. Das Löschen der App löscht das Konto nicht.</li>
 </ul>
 
 <h2 id="webseite">10. Diese Webseite</h2>
@@ -244,7 +257,7 @@
 <h3>Keine Cookies, nichts von Dritten</h3>
 <p>Die Seite setzt keine Cookies, nutzt keinen lokalen Speicher im Browser, lädt keine Schriften, Skripte oder Bilder von Dritten und hat kein Kontaktformular. Es gibt keine Analyse- oder Tracking-Werkzeuge.</p>
 <h3>Kontakt per E-Mail oder Telefon</h3>
-<p>Wenn du mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a> schreibst, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht nur, um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um deinen Kauf oder die Nutzung der App geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, Anfragen zu beantworten). Mein E-Mail-Postfach wird von einem E-Mail-Anbieter betrieben; dort wird deine Nachricht gespeichert. Für Google-Dienste gilt <a href="#dritte">Abschnitt 5</a> (EU-US Data Privacy Framework). Ich lösche die Nachricht, sobald dein Anliegen erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht. Rufst du mich unter der Nummer aus dem Impressum an, verarbeite ich deine Telefonnummer und das, was du mir sagst, ebenfalls nur, um dein Anliegen zu beantworten.</p>
+<p>Wenn du mir an <a href="mailto:info.nitera.net@gmail.com">info.nitera.net@gmail.com</a> schreibst, verarbeite ich deine E-Mail-Adresse und den Inhalt deiner Nachricht nur, um deine Anfrage zu beantworten. Schreibst du über „Feedback senden“ in der App, trägt die App in den E-Mail-Entwurf App-Version, Android-Version, Gerätemodell, App-Sprache, Pro-Status und Anzeigegröße ein, damit ich Fehler nachstellen kann; du siehst diese Angaben vor dem Absenden und kannst sie löschen, die App selbst sendet nichts. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um deinen Kauf oder die Nutzung der App geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, Anfragen zu beantworten). Mein E-Mail-Postfach wird von einem E-Mail-Anbieter betrieben; dort wird deine Nachricht gespeichert. Für Google-Dienste gilt <a href="#dritte">Abschnitt 5</a> (EU-US Data Privacy Framework). Ich lösche die Nachricht, sobald dein Anliegen erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht. Rufst du mich unter der Nummer aus dem Impressum an, verarbeite ich deine Telefonnummer und das, was du mir sagst, ebenfalls nur, um dein Anliegen zu beantworten.</p>
 
 <h2 id="rechte">11. Deine Rechte</h2>
 <p>Nach der DSGVO hast du gegenüber dem Verantwortlichen diese Rechte:</p>
@@ -258,8 +271,8 @@
 <p>Eine automatisierte Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO) findet nicht statt. Du bist weder gesetzlich noch vertraglich verpflichtet, mir Daten bereitzustellen; ohne deine E-Mail-Adresse kann ich eine Anfrage lediglich nicht beantworten.</p>
 
 <h2 id="aenderungen">12. Änderungen dieser Erklärung</h2>
-<p>Wenn die App neue Funktionen bekommt oder sich Dienste Dritter ändern, passe ich diese Erklärung an. Die aktuelle Fassung findest du immer auf dieser Seite, über den Link im Play Store und in der App unter Einstellungen → Über. Das Datum der letzten Änderung steht hier:</p>
-<p><strong>Stand: 23. November 2026</strong></p>
+<p>Wenn die App neue Funktionen bekommt oder sich Dienste Dritter ändern, passe ich diese Erklärung an. Die aktuelle Fassung findest du immer auf dieser Seite, über den Link im Play Store und in der App unter Einstellungen → Hilfe &amp; Info. Das Datum der letzten Änderung steht hier:</p>
+<p><strong>Stand: 27. Dezember 2026</strong></p>
   </main>
 
   <footer>
